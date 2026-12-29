@@ -15,8 +15,6 @@
 
 ### 관계형 데이터베이스와 SQL
 
-- [DBMS와 관계형 데이터베이스](Study/Database/%EC%9E%85%EB%AC%B8/1.%20DBMS%EC%99%80%20%EA%B4%80%EA%B3%84%ED%98%95%20%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4.md)
-- [데이터베이스 사용과 SQL의 역할](Study/Database/%EC%9E%85%EB%AC%B8/2.%20%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4%EB%A5%BC%20%EC%8B%A4%EC%A0%9C%EB%A1%9C%20%EC%82%AC%EC%9A%A9%ED%95%98%EA%B8%B0%20%2B%20SQL%EC%9D%98%20%EC%97%AD%ED%95%A0.md)
 - [PostgreSQL — 관계형 데이터베이스 개념](https://www.postgresql.org/docs/16/tutorial-concepts.html)
 
 ### 스키마 마이그레이션
@@ -37,7 +35,6 @@
 
 ### 리버스 프록시
 
-- [요청은 어떻게 Spring Boot까지 가는가](Study/Infra/Nginx/2.%20%EC%9A%94%EC%B2%AD%EC%9D%80%20%EC%96%B4%EB%96%BB%EA%B2%8C%20Spring%20Boot%EA%B9%8C%EC%A7%80%20%EA%B0%80%EB%8A%94%EA%B0%80.md)
 - [NGINX — HTTP Proxy Module](https://nginx.org/en/docs/http/ngx_http_proxy_module.html)
 
 ## Spring Security
