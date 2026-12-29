@@ -50,10 +50,26 @@ jobs:
           python-version: "3.12"
       - name: Install the repository's YAML parser
         run: python -m pip install --disable-pip-version-check PyYAML==6.0.3 markdown-it-py==3.0.0 mdurl==0.1.2
-      - name: Check generated index
-        run: python scripts/atlas/build.py --check
-      - name: Validate internal links and generated graph
-        run: python scripts/atlas/validate.py --check
+      - name: Check generated index, internal links and graph
+        shell: bash
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+        run: |
+          set -euo pipefail
+          if [[ "$EVENT_NAME" != "push" ]]; then
+            python scripts/atlas/build.py --check
+            python scripts/atlas/validate.py --check
+            exit 0
+          fi
+          # Vault auto-sync cannot regenerate these files, so staleness only warns on push.
+          # Real errors (broken links, duplicate IDs, bad metadata) still fail here.
+          python scripts/atlas/build.py
+          python scripts/atlas/validate.py
+          if ! git diff --quiet; then
+            echo '::warning::Atlas generated files are stale; the maintenance review PR refreshes them.'
+            git diff --stat
+            git restore -- README.md scripts/atlas/knowledge-graph.json
+          fi
       - name: Test Atlas generation and snapshot safety
         run: python -m unittest discover -s scripts -p 'test_atlas.py' -v
       - name: Determine whether existing subsystems need regression testing

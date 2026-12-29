@@ -27,6 +27,8 @@ python scripts/atlas/validate.py --check
 python -m unittest discover -s scripts -p 'test_atlas.py' -v
 ```
 
+Vault 자동 동기화의 `main` push에서는 생성 파일이 오래되어도 경고만 남기고(깨진 링크·중복 ID는 실패), PR과 수동 실행에서는 실패한다. 편입 노트를 삭제·이동한 뒤의 갱신은 maintenance 검토 PR로 반영한다.
+
 README 마커 외 영역은 수동 관리한다. 관계 JSON은 분류와 명시 링크만 나타내며 추천·선행 학습 관계를 추론하지 않는다. 내부 링크 검사는 편입 노트의 CommonMark/Obsidian Wikilink/이미지·Image Grid를 대상으로 한다. 제목·본문 정확 중복은 검토 경고, 중복 ID·깨진 경로·모호한 참조는 오류다. GitHub 앵커와 Obsidian 제목/블록 규칙이 다르며, Markdown 파서 근거 위치는 해당 블록의 시작 줄이다. 비편입 문서 전체의 무결성을 보장하지 않는다. Wiki·Daily Tech는 기존 검증 책임을 유지한다.
 
 ## 블로그와 외부 링크
