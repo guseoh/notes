@@ -8,7 +8,6 @@
 
 ### 클래스와 객체
 
-- [클래스와 데이터](Study/Java/1-1%20%ED%81%B4%EB%9E%98%EC%8A%A4%EC%99%80%20%EB%8D%B0%EC%9D%B4%ED%84%B0.md)
 - [Java Language Specification §8 — 클래스](https://docs.oracle.com/javase/specs/jls/se25/html/jls-8.html)
 
 ## 데이터베이스
@@ -49,8 +48,6 @@
 
 ### 기준선과 지연 시간
 
-- [성능 엔지니어링과 기준선](Study/Performance/01.%20%EC%84%B1%EB%8A%A5%20%EC%97%94%EC%A7%80%EB%8B%88%EC%96%B4%EB%A7%81%EA%B3%BC%20%EA%B8%B0%EC%A4%80%EC%84%A0.md)
-- [응답 시간 백분위와 꼬리 지연](Study/Performance/07.%20Latency%20Percentile%EA%B3%BC%20Tail%20Latency.md)
 - [Prometheus — 히스토그램과 요약](https://prometheus.io/docs/practices/histograms/)
 - [OpenJDK JMH — Java 벤치마크 실험 도구 (저장소)](https://github.com/openjdk/jmh)
 
